@@ -1,0 +1,251 @@
+{
+ "source": "NASA Space Weather Database Of Notifications, Knowledge, Information (DONKI), SEP endpoint via https://api.nasa.gov/DONKI/SEP",
+ "retrieved": "2026-11-14",
+ "note": "Archived 2024 events detected near Earth (GOES, SOHO, ACE) or at STEREO-A. Model-only entries removed. Severity tier is a gameplay classification: Severe = GOES >100 MeV detection, Strong = GOES >10 MeV, Moderate = other detections. These are not Mars-surface measurements.",
+ "events": [
+  {
+   "sepId": "2024-01-02T23:22:00-SEP-002",
+   "date": "2024-01-02",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV",
+   "linkedActivity": "2023-12-31T21:40:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/28445/-1"
+  },
+  {
+   "sepId": "2024-01-22T13:42:00-SEP-001",
+   "date": "2024-01-22",
+   "strongestDetection": "SOHO: COSTEP 15.8-39.8 MeV",
+   "instruments": "SOHO: COSTEP 15.8-39.8 MeV",
+   "linkedActivity": "2024-01-21T00:03:00-FLR-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/28685/-1"
+  },
+  {
+   "sepId": "2024-01-29T05:11:00-SEP-001",
+   "date": "2024-01-29",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-01-29T03:54:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/28836/-1"
+  },
+  {
+   "sepId": "2024-02-09T15:09:00-SEP-001",
+   "date": "2024-02-09",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-02-09T12:53:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/29076/-1"
+  },
+  {
+   "sepId": "2024-02-12T07:41:00-SEP-001",
+   "date": "2024-02-12",
+   "strongestDetection": "GOES-P: SEISS >100 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; GOES-P: SEISS >100 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-02-12T06:36:00-CME-001",
+   "severity": 2,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/29154/-1"
+  },
+  {
+   "sepId": "2024-03-15T20:29:00-SEP-001",
+   "date": "2024-03-15",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-03-15T02:10:00-CME-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/29606/-1"
+  },
+  {
+   "sepId": "2024-03-23T05:57:00-SEP-001",
+   "date": "2024-03-23",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-03-23T00:58:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/29721/-1"
+  },
+  {
+   "sepId": "2024-05-10T13:35:00-SEP-001",
+   "date": "2024-05-10",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-05-08T04:20:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30677/-1"
+  },
+  {
+   "sepId": "2024-05-10T12:59:00-SEP-001",
+   "date": "2024-05-10",
+   "strongestDetection": "SOHO: COSTEP 15.8-39.8 MeV",
+   "instruments": "SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV",
+   "linkedActivity": "2024-05-09T08:45:00-FLR-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30675/-1"
+  },
+  {
+   "sepId": "2024-05-11T02:10:00-SEP-001",
+   "date": "2024-05-11",
+   "strongestDetection": "GOES-P: SEISS >100 MeV",
+   "instruments": "GOES-P: SEISS >100 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-05-11T01:10:00-FLR-001",
+   "severity": 2,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30714/-1"
+  },
+  {
+   "sepId": "2024-05-13T12:44:00-SEP-001",
+   "date": "2024-05-13",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-05-13T08:06:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30811/-1"
+  },
+  {
+   "sepId": "2024-06-08T02:25:00-SEP-001",
+   "date": "2024-06-08",
+   "strongestDetection": "GOES-P: SEISS >100 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; GOES-P: SEISS >100 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-06-08T00:39:00-FLR-001",
+   "severity": 2,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/31338/-1"
+  },
+  {
+   "sepId": "2024-06-12T00:21:00-SEP-001",
+   "date": "2024-06-12",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "SOHO: COSTEP 15.8-39.8 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-06-11T23:12:00-CME-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/31435/-1"
+  },
+  {
+   "sepId": "2024-07-23T01:20:00-SEP-001",
+   "date": "2024-07-23",
+   "strongestDetection": "GOES-P: SEISS >100 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; GOES-P: SEISS >100 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-07-23T00:23:00-CME-001",
+   "severity": 2,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/32110/-1"
+  },
+  {
+   "sepId": "2024-08-05T17:26:00-SEP-001",
+   "date": "2024-08-05",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-08-05T13:24:00-FLR-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/32560/-1"
+  },
+  {
+   "sepId": "2024-09-01T23:14:00-SEP-001",
+   "date": "2024-09-01",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-09-01T11:45:00-FLR-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33103/-1"
+  },
+  {
+   "sepId": "2024-09-03T08:39:00-SEP-001",
+   "date": "2024-09-03",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-09-03T08:12:00-CME-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33136/-1"
+  },
+  {
+   "sepId": "2024-09-05T15:51:00-SEP-001",
+   "date": "2024-09-05",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-09-05T07:24:00-CME-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33202/-1"
+  },
+  {
+   "sepId": "2024-09-09T07:58:00-SEP-001",
+   "date": "2024-09-09",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-09-09T05:23:00-CME-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33255/-1"
+  },
+  {
+   "sepId": "2024-09-09T20:55:00-SEP-002",
+   "date": "2024-09-09",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-09-09T16:58:00-FLR-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33290/-1"
+  },
+  {
+   "sepId": "2024-09-17T04:40:00-SEP-001",
+   "date": "2024-09-17",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV",
+   "linkedActivity": "2024-09-14T15:13:00-FLR-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33473/-1"
+  },
+  {
+   "sepId": "2024-10-09T03:50:00-SEP-001",
+   "date": "2024-10-09",
+   "strongestDetection": "GOES-P: SEISS >100 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; GOES-P: SEISS >100 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-10-09T01:25:00-FLR-001",
+   "severity": 2,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/33868/-1"
+  },
+  {
+   "sepId": "2024-10-26T18:57:00-SEP-001",
+   "date": "2024-10-26",
+   "strongestDetection": "SOHO: COSTEP 15.8-39.8 MeV",
+   "instruments": "SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV",
+   "linkedActivity": "2024-10-24T03:30:00-FLR-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/34227/-1"
+  },
+  {
+   "sepId": "2024-10-26T18:05:00-SEP-001",
+   "date": "2024-10-26",
+   "strongestDetection": "GOES-P: SEISS >10 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-10-24T03:48:00-CME-001",
+   "severity": 1,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/34222/-1"
+  },
+  {
+   "sepId": "2024-11-21T18:45:00-SEP-001",
+   "date": "2024-11-21",
+   "strongestDetection": "GOES-P: SEISS >100 MeV",
+   "instruments": "GOES-P: SEISS >10 MeV; GOES-P: SEISS >100 MeV; SOHO: COSTEP 15.8-39.8 MeV; SOHO: COSTEP 28.2-50.1 MeV; STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-11-21T18:12:00-CME-001",
+   "severity": 2,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/35199/-1"
+  },
+  {
+   "sepId": "2024-12-18T12:01:00-SEP-001",
+   "date": "2024-12-18",
+   "strongestDetection": "STEREO A: IMPACT 13-100 MeV",
+   "instruments": "STEREO A: IMPACT 13-100 MeV",
+   "linkedActivity": "2024-12-17T16:00:00-CME-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/35736/-1"
+  },
+  {
+   "sepId": "2024-12-21T16:12:00-SEP-001",
+   "date": "2024-12-21",
+   "strongestDetection": "SOHO: COSTEP 15.8-39.8 MeV",
+   "instruments": "SOHO: COSTEP 15.8-39.8 MeV",
+   "linkedActivity": "2024-12-19T17:53:00-CME-001",
+   "severity": 0,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/35838/-1"
+  }
+ ],
+ "curation": "Records fetched from api.nasa.gov/DONKI/SEP on 2026-11-14 and grouped/filtered by an AI-assisted script (Claude, Anthropic). Values (IDs, dates, instruments, linked activity IDs) are copied unchanged from NASA DONKI."
+}

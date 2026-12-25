@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9564cbe79933dc4eb5b0360458a6052, type: 3}
+  m_Name: VisualTheme
+  m_EditorClassIdentifier: MarsColony::MarsColony.VisualTheme
+  terrain: {fileID: 2100000, guid: 0dd40bce4226ece43b404a33fed4c878, type: 2}
+  rock: {fileID: 2100000, guid: 670fb83f88c37154996094e4089c7742, type: 2}
+  hullWhite: {fileID: 2100000, guid: b54383fc30f9c4e44ba891739409ad29, type: 2}
+  accentOrange: {fileID: 2100000, guid: 042cb81c685337443a608b8371b26967, type: 2}
+  metalDark: {fileID: 2100000, guid: 44695ca7b9375a44593815f7707ba109, type: 2}
+  metalLight: {fileID: 2100000, guid: fedb505b3725fcf4f95fb71ebaaf7435, type: 2}
+  solarCell: {fileID: 2100000, guid: c312748b3bf6192408e880ce6ea51c7c, type: 2}
+  glassGlow: {fileID: 2100000, guid: 81ca9e2310469294abe1d71807076f4f, type: 2}
+  greenhouseGlass: {fileID: 2100000, guid: 9c7e65380a3b5714d8338709390db227, type: 2}
+  plant: {fileID: 2100000, guid: 71a3a96277ebb7841b17fea6039c2f18, type: 2}
+  emissiveWarm: {fileID: 2100000, guid: 977cecb7f28d6724ba440ea4f0d16b25, type: 2}
+  emissiveCyan: {fileID: 2100000, guid: e479939395258dd42a5c9547722e76fb, type: 2}
+  statusLamp: {fileID: 2100000, guid: f211863b13c297a45b6bd802ed6433a4, type: 2}
+  regolith: {fileID: 2100000, guid: c21a34f17c0315d40b8a225ab934be56, type: 2}
+  tankBlue: {fileID: 2100000, guid: 9855fa16db62ec94d99cea8dfde3a290, type: 2}
+  batteryYellow: {fileID: 2100000, guid: 92407f4421de5ed41881d38a1bd0e03d, type: 2}
+  ghostValid: {fileID: 2100000, guid: b9d9934d63b617344ab4145c02354e02, type: 2}
+  ghostInvalid: {fileID: 2100000, guid: c02124ff95721b74999064247df756a1, type: 2}
+  construction: {fileID: 2100000, guid: 44be5a0edffc6df489f3c4e67ca72c4c, type: 2}
+  selectionRing: {fileID: 2100000, guid: 058370ed035b14341bab069d2c9ec615, type: 2}
+  particle: {fileID: 2100000, guid: 6ae914e3cdad87047b664b618c5644d3, type: 2}
+  gridOverlay: {fileID: 2100000, guid: 36c06602f7bf3ed42b7f6d505c792ede, type: 2}
+  suitFabric: {fileID: 2100000, guid: 9959882eea22d064899f75175576edb1, type: 2}
+  visorGold: {fileID: 2100000, guid: d67f7b9d9c4f6a842b6787439e3ed669, type: 2}

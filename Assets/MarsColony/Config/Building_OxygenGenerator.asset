@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27eb2454093d2248b7acfa8b3e0ab94, type: 3}
+  m_Name: Building_OxygenGenerator
+  m_EditorClassIdentifier: MarsColony::MarsColony.BuildingDefinition
+  type: 4
+  displayName: Oxygen Generator
+  description: 'Makes oxygen for the crew. Two modes: split WATER with electricity
+    (efficient, uses water) or split Martian CO2 like NASA''s MOXIE experiment (no
+    water, more power).'
+  scienceNote: Electrolysis splits water (H2O) into hydrogen and oxygen; the ISS
+    makes oxygen this way. NASA's MOXIE on the Perseverance rover proved that oxygen
+    can be made from Mars' carbon dioxide air.
+  playerBuildable: 1
+  maxCount: 3
+  accentColor: {r: 0.45, g: 0.8, b: 1, a: 1}
+  materialCost: 30
+  buildHours: 8
+  footprint: {x: 2, y: 2}
+  defaultPriority: 0
+  peakGenerationKw: 0
+  storageCapacityKwh: 0
+  modes:
+  - name: Electrolysis (water)
+    description: Splits about 1.1 kg of water for every 1 kg of oxygen.
+    powerDemandKw: 1.6
+    inputs:
+    - type: 1
+      perHour: 0.2
+    outputs:
+    - type: 0
+      perHour: 0.18
+  - name: CO2 split (MOXIE-style)
+    description: Pulls oxygen out of Martian air. No water needed, but almost twice
+      the power.
+    powerDemandKw: 3
+    inputs: []
+    outputs:
+    - type: 0
+      perHour: 0.16
+  growthDelayHours: 0
+  delayedOutputs: []
+  growthLossAfterHours: 24
+  capacityBonus: []
+  crewCapacity: 0
+  gcrTransmission: 1
+  sepTransmission: 1
+  maxShieldingLevel: 0
+  shieldingUpgradeCost: 20
+  shieldingUpgradeHours: 6

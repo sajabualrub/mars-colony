@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27eb2454093d2248b7acfa8b3e0ab94, type: 3}
+  m_Name: Building_SolarArray
+  m_EditorClassIdentifier: MarsColony::MarsColony.BuildingDefinition
+  type: 2
+  displayName: Solar Array
+  description: 'Makes electricity from sunlight: up to 5 kW at Mars noon, nothing
+    at night. Output drops when dust covers the sky or the panels.'
+  scienceNote: Mars is about 1.5 times farther from the Sun than Earth, so sunlight
+    there is only about 43% as strong. Dust in the air and on panels reduces it further.
+  playerBuildable: 1
+  maxCount: 10
+  accentColor: {r: 0.25, g: 0.45, b: 0.95, a: 1}
+  materialCost: 12
+  buildHours: 4
+  footprint: {x: 2, y: 3}
+  defaultPriority: 2
+  peakGenerationKw: 5
+  storageCapacityKwh: 0
+  modes: []
+  growthDelayHours: 0
+  delayedOutputs: []
+  growthLossAfterHours: 24
+  capacityBonus: []
+  crewCapacity: 0
+  gcrTransmission: 1
+  sepTransmission: 1
+  maxShieldingLevel: 0
+  shieldingUpgradeCost: 20
+  shieldingUpgradeHours: 6

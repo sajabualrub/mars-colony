@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27eb2454093d2248b7acfa8b3e0ab94, type: 3}
+  m_Name: Building_Greenhouse
+  m_EditorClassIdentifier: MarsColony::MarsColony.BuildingDefinition
+  type: 5
+  displayName: Greenhouse
+  description: Grows fresh food under grow-lights. Needs power and water every hour,
+    and crops take 4 sols before the first harvest. Plants also make a little oxygen.
+  scienceNote: Plants need light, water, warmth and time. NASA grows plants on the
+    ISS (the Veggie experiment) to learn how to farm in space.
+  playerBuildable: 1
+  maxCount: 3
+  accentColor: {r: 0.45, g: 0.9, b: 0.4, a: 1}
+  materialCost: 30
+  buildHours: 10
+  footprint: {x: 3, y: 4}
+  defaultPriority: 2
+  peakGenerationKw: 0
+  storageCapacityKwh: 0
+  modes:
+  - name: Growing
+    description: Lights, heating and irrigation.
+    powerDemandKw: 1.8
+    inputs:
+    - type: 1
+      perHour: 0.12
+    outputs:
+    - type: 0
+      perHour: 0.01
+  growthDelayHours: 96
+  delayedOutputs:
+  - type: 2
+    perHour: 0.2
+  growthLossAfterHours: 24
+  capacityBonus: []
+  crewCapacity: 0
+  gcrTransmission: 1
+  sepTransmission: 1
+  maxShieldingLevel: 0
+  shieldingUpgradeCost: 20
+  shieldingUpgradeHours: 6

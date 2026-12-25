@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e54921e2d43102544909bd0cb97e07c3, type: 3}
+  m_Name: Resource_Food
+  m_EditorClassIdentifier: MarsColony::MarsColony.ResourceDefinition
+  type: 2
+  displayName: Food
+  unit: kg
+  initialAmount: 140
+  baseCapacity: 250
+  color: {r: 0.55, g: 0.85, b: 0.35, a: 1}
+  shortLabel: FOOD
+  tooltip: Food brought from Earth plus anything grown in greenhouses. Each astronaut
+    eats about 1.8 kg per sol (including packaging, approx.).

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e54921e2d43102544909bd0cb97e07c3, type: 3}
+  m_Name: Resource_Oxygen
+  m_EditorClassIdentifier: MarsColony::MarsColony.ResourceDefinition
+  type: 0
+  displayName: Oxygen
+  unit: kg
+  initialAmount: 30
+  baseCapacity: 60
+  color: {r: 0.45, g: 0.8, b: 1, a: 1}
+  shortLabel: O2
+  tooltip: Oxygen (O2) for the crew to breathe. Each astronaut uses about 0.82 kg
+    per sol (NASA life-support baseline). Mars air is 95% carbon dioxide, so oxygen
+    must be made.

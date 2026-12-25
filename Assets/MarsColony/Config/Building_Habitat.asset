@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27eb2454093d2248b7acfa8b3e0ab94, type: 3}
+  m_Name: Building_Habitat
+  m_EditorClassIdentifier: MarsColony::MarsColony.BuildingDefinition
+  type: 1
+  displayName: Shielded Habitat
+  description: A bigger, better-protected home. Thick walls block more radiation
+    and extra tanks store more oxygen and water. Can be covered with regolith (Mars
+    soil) for even more shielding.
+  scienceNote: Regolith (loose Martian soil) piled on a habitat is a practical radiation
+    shield because it does not have to be launched from Earth.
+  playerBuildable: 1
+  maxCount: 2
+  accentColor: {r: 0.95, g: 0.95, b: 0.98, a: 1}
+  materialCost: 35
+  buildHours: 12
+  footprint: {x: 3, y: 3}
+  defaultPriority: 1
+  peakGenerationKw: 0
+  storageCapacityKwh: 0
+  modes:
+  - name: Life support
+    description: Air, heat and lights for the second module.
+    powerDemandKw: 0.6
+    inputs: []
+    outputs: []
+  growthDelayHours: 0
+  delayedOutputs: []
+  growthLossAfterHours: 24
+  capacityBonus:
+  - type: 0
+    perHour: 40
+  - type: 1
+    perHour: 100
+  crewCapacity: 4
+  gcrTransmission: 0.75
+  sepTransmission: 0.3
+  maxShieldingLevel: 3
+  shieldingUpgradeCost: 20
+  shieldingUpgradeHours: 6

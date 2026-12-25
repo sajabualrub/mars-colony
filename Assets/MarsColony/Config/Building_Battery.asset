@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27eb2454093d2248b7acfa8b3e0ab94, type: 3}
+  m_Name: Building_Battery
+  m_EditorClassIdentifier: MarsColony::MarsColony.BuildingDefinition
+  type: 3
+  displayName: Battery Storage
+  description: Stores 40 kWh of electricity. Charges from extra solar power in the
+    day and keeps systems running at night.
+  scienceNote: 'Storing energy is the key to solar power on Mars: nights last about
+    12 hours, and dust storms can last weeks.'
+  playerBuildable: 1
+  maxCount: 6
+  accentColor: {r: 1, g: 0.82, b: 0.25, a: 1}
+  materialCost: 18
+  buildHours: 4
+  footprint: {x: 2, y: 2}
+  defaultPriority: 2
+  peakGenerationKw: 0
+  storageCapacityKwh: 40
+  modes: []
+  growthDelayHours: 0
+  delayedOutputs: []
+  growthLossAfterHours: 24
+  capacityBonus: []
+  crewCapacity: 0
+  gcrTransmission: 1
+  sepTransmission: 1
+  maxShieldingLevel: 0
+  shieldingUpgradeCost: 20
+  shieldingUpgradeHours: 6

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27eb2454093d2248b7acfa8b3e0ab94, type: 3}
+  m_Name: Building_IceDrill
+  m_EditorClassIdentifier: MarsColony::MarsColony.BuildingDefinition
+  type: 6
+  displayName: Ice Drill
+  description: Digs up buried ice and melts it into water. Uses a lot of power.
+  scienceNote: Orbiters such as Mars Reconnaissance Orbiter have found water ice
+    under the surface in many places. Using local resources is called In-Situ Resource
+    Utilization (ISRU).
+  playerBuildable: 1
+  maxCount: 2
+  accentColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  materialCost: 25
+  buildHours: 8
+  footprint: {x: 2, y: 2}
+  defaultPriority: 3
+  peakGenerationKw: 0
+  storageCapacityKwh: 0
+  modes:
+  - name: Drilling
+    description: Heats and extracts ice from the ground.
+    powerDemandKw: 2
+    inputs: []
+    outputs:
+    - type: 1
+      perHour: 0.35
+  growthDelayHours: 0
+  delayedOutputs: []
+  growthLossAfterHours: 24
+  capacityBonus: []
+  crewCapacity: 0
+  gcrTransmission: 1
+  sepTransmission: 1
+  maxShieldingLevel: 0
+  shieldingUpgradeCost: 20
+  shieldingUpgradeHours: 6

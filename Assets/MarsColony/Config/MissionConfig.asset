@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49500b07b8a239a4a88d112d6d477bb4, type: 3}
+  m_Name: MissionConfig
+  m_EditorClassIdentifier: MarsColony::MarsColony.MissionConfig
+  crewCount: 4
+  missionSols: 30
+  hoursPerSol: 24
+  secondsPerSolAt1x: 24
+  startHourOfSol: 7
+  fixedSeed: 0
+  oxygenKgPerPersonSol: 0.82
+  waterKgPerPersonSol: 1
+  foodKgPerPersonSol: 1.8
+  healthLossNoOxygenPerHour: 9
+  healthLossNoWaterPerHour: 1.4
+  healthLossNoFoodPerHour: 0.7
+  healthLossNoLifeSupportPerHour: 2.5
+  healthRecoveryPerHour: 0.25
+  healthLossPerMsvAboveLimit: 0
+  sunriseHour: 6
+  sunsetHour: 18
+  clearSkyOpticalDepth: 0.5
+  dustAttenuationK: 0.3
+  panelDustLossPerSol: 0.004
+  batteryChargeEfficiency: 0.9
+  surfaceGcrMsvPerSol: 0.67
+  missionDoseLimitMsv: 100
+  doseGoalMsv: 50
+  sepDoseRatePerHour: {x: 0.8, y: 2, z: 4}
+  maxSimultaneousEva: 2
+  dustStormStartSolRange: {x: 6, y: 9}
+  dustStormDurationSols: {x: 4, y: 6}
+  dustStormPeakTau: {x: 3.5, y: 5.5}
+  radiationStormSolRange: {x: 13, y: 17}
+  radiationStormDurationHours: {x: 18, y: 30}
+  radiationWarningHours: 3
+  failureSolRange: {x: 20, y: 24}
+  waterWallCost: 60
+  repairMaterialCost: 15
+  repairEvaHours: 3
+  earthMarsDistanceStartAu: 1.52
+  earthMarsDistanceChangePerSol: 0.004
